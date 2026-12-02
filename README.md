@@ -84,6 +84,14 @@ The project uses six PhonePe Pulse datasets:
 
 This project demonstrates how Power BI can be used to transform raw fintech data into interactive dashboards and meaningful business insights. It helps explore digital payment trends, geographical performance, and user engagement across India.
 
+## Dashboard Preview
+
+[View Complete Power BI Dashboard (PDF)](Phonepe%20project_1.pdf)
+
+## Power BI Project File
+
+[Download PBIX File](Phonepe%20project_1.pbix)
+
 ---
 
 **Project:** PhonePe Pulse Data Visualization and Exploration  
